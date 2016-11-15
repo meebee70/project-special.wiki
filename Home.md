@@ -1,3 +1,3 @@
 Welcome to the project-special wiki!
 
-why are you looking at this page?
+this is where you can find help on topics relating to the code writing, and later gameplay
